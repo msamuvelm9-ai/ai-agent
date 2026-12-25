@@ -1,0 +1,6 @@
+{
+  "name": "Relay Agent",
+  "description": "A clean AI agent workspace that reasons step by step, runs built-in tools like web search, calculations, unit conversions, time lookup, and persistent notes, and shows its full trace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
